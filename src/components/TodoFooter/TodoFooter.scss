@@ -1,0 +1,46 @@
+footer{
+    max-width: 500px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: #161b22;
+    margin: 0 auto;
+    padding: 10px;
+    column-gap: 5px;
+    .btnFooter{
+        background-color:inherit;
+        transition: 0.3s;
+        padding: 4px 8px;
+        border:2px #161b22 solid;
+        font-size: 18px;
+        svg{
+            color:white;
+            // background:
+            width: 28px;
+            height: 28px;
+        }
+        &:hover{
+            border: solid gray 2px;
+        }
+        &:active{
+            border:solid gray 2px;
+            transform: translateY(3px);
+        }
+    }
+    .footerBtns{
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        max-width: 270px;
+        width: 100%;
+    }
+    .active{
+        color:gray;
+        border:gray solid 2px;
+    }
+    h3{
+        font-size: 14px;
+
+    }
+}
